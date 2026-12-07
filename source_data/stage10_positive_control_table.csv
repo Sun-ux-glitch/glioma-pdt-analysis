@@ -1,0 +1,10 @@
+﻿score,comparator,n_donors,median_delta_DC_minus_comparator,n_positive,n_negative,min,max
+M_rel,macrophage,8,-0.01038,3,5,-0.02975,0.02846
+M_rel,microglial cell,8,-0.0013,4,4,-0.02436,0.02834
+M_rel,cycling myeloid cell,8,-0.03798,1,7,-0.05042,0.00425
+DC_identity,macrophage,8,0.14609,7,1,-0.0316,0.2049
+DC_identity,microglial cell,8,0.17026,7,1,-0.01296,0.22151
+DC_identity,cycling myeloid cell,8,0.1486,7,1,-0.04279,0.19072
+DC_activation,macrophage,8,0.07173,6,2,-0.04376,0.18823
+DC_activation,microglial cell,8,0.05625,5,3,-0.09927,0.16426
+DC_activation,cycling myeloid cell,8,0.04875,5,3,-0.11331,0.16288

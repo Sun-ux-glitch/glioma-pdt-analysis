@@ -1,0 +1,7 @@
+﻿signature,comparator,n_donors,median_delta_DC_minus_comparator,n_positive,n_negative
+DC_identity,macrophage,8,0.1461,7,1
+DC_identity,microglial cell,8,0.1703,7,1
+Macrophage_identity,macrophage,8,-0.4791,0,8
+Macrophage_identity,microglial cell,8,-0.4931,0,8
+Microglial_identity,macrophage,8,-0.1404,0,8
+Microglial_identity,microglial cell,8,-0.1998,0,8

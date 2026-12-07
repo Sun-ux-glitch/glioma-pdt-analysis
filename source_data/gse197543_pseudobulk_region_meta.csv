@@ -1,0 +1,97 @@
+﻿group,patient_id,region,cell_type,n_cells
+GBM_604|PBMC|B cells,GBM_604,PBMC,B cells,399
+GBM_604|PBMC|CD4+ T cells,GBM_604,PBMC,CD4+ T cells,1804
+GBM_604|PBMC|CD8+ T cells,GBM_604,PBMC,CD8+ T cells,831
+GBM_604|PBMC|Monocytes,GBM_604,PBMC,Monocytes,1542
+GBM_604|PBMC|NK cells,GBM_604,PBMC,NK cells,795
+GBM_604|PBMC|Neutrophils,GBM_604,PBMC,Neutrophils,195
+GBM_604|center|B cells,GBM_604,center,B cells,33
+GBM_604|center|CD4+ T cells,GBM_604,center,CD4+ T cells,64
+GBM_604|center|CD45- cells,GBM_604,center,CD45- cells,2833
+GBM_604|center|CD8+ T cells,GBM_604,center,CD8+ T cells,181
+GBM_604|center|Macrophages,GBM_604,center,Macrophages,245
+GBM_604|center|Microglia,GBM_604,center,Microglia,70
+GBM_604|center|NK cells,GBM_604,center,NK cells,29
+GBM_604|center|Neutrophils,GBM_604,center,Neutrophils,27
+GBM_604|periphery|B cells,GBM_604,periphery,B cells,31
+GBM_604|periphery|CD4+ T cells,GBM_604,periphery,CD4+ T cells,89
+GBM_604|periphery|CD45- cells,GBM_604,periphery,CD45- cells,530
+GBM_604|periphery|CD8+ T cells,GBM_604,periphery,CD8+ T cells,217
+GBM_604|periphery|Macrophages,GBM_604,periphery,Macrophages,76
+GBM_604|periphery|Microglia,GBM_604,periphery,Microglia,23
+GBM_604|periphery|NK cells,GBM_604,periphery,NK cells,55
+GBM_609|PBMC|B cells,GBM_609,PBMC,B cells,462
+GBM_609|PBMC|CD4+ T cells,GBM_609,PBMC,CD4+ T cells,2664
+GBM_609|PBMC|CD8+ T cells,GBM_609,PBMC,CD8+ T cells,425
+GBM_609|PBMC|Monocytes,GBM_609,PBMC,Monocytes,1652
+GBM_609|PBMC|NK cells,GBM_609,PBMC,NK cells,649
+GBM_609|PBMC|Neutrophils,GBM_609,PBMC,Neutrophils,63
+GBM_609|periphery|B cells,GBM_609,periphery,B cells,50
+GBM_609|periphery|CD4+ T cells,GBM_609,periphery,CD4+ T cells,478
+GBM_609|periphery|CD45- cells,GBM_609,periphery,CD45- cells,216
+GBM_609|periphery|CD8+ T cells,GBM_609,periphery,CD8+ T cells,158
+GBM_609|periphery|Macrophages,GBM_609,periphery,Macrophages,44
+GBM_609|periphery|Microglia,GBM_609,periphery,Microglia,59
+GBM_609|periphery|NK cells,GBM_609,periphery,NK cells,186
+GBM_609|periphery|Neutrophils,GBM_609,periphery,Neutrophils,38
+GBM_616|PBMC|B cells,GBM_616,PBMC,B cells,196
+GBM_616|PBMC|CD4+ T cells,GBM_616,PBMC,CD4+ T cells,2253
+GBM_616|PBMC|CD8+ T cells,GBM_616,PBMC,CD8+ T cells,595
+GBM_616|PBMC|Monocytes,GBM_616,PBMC,Monocytes,5155
+GBM_616|PBMC|NK cells,GBM_616,PBMC,NK cells,872
+GBM_616|PBMC|Neutrophils,GBM_616,PBMC,Neutrophils,36
+GBM_616|center|CD4+ T cells,GBM_616,center,CD4+ T cells,54
+GBM_616|center|CD45- cells,GBM_616,center,CD45- cells,482
+GBM_616|center|CD8+ T cells,GBM_616,center,CD8+ T cells,102
+GBM_616|center|Macrophages,GBM_616,center,Macrophages,40
+GBM_616|center|Microglia,GBM_616,center,Microglia,31
+GBM_616|center|Monocytes,GBM_616,center,Monocytes,52
+GBM_616|center|NK cells,GBM_616,center,NK cells,62
+GBM_616|periphery|CD4+ T cells,GBM_616,periphery,CD4+ T cells,158
+GBM_616|periphery|CD8+ T cells,GBM_616,periphery,CD8+ T cells,127
+GBM_616|periphery|Macrophages,GBM_616,periphery,Macrophages,80
+GBM_616|periphery|Monocytes,GBM_616,periphery,Monocytes,362
+GBM_616|periphery|NK cells,GBM_616,periphery,NK cells,113
+GBM_616|periphery|Neutrophils,GBM_616,periphery,Neutrophils,129
+GBM_617|PBMC|B cells,GBM_617,PBMC,B cells,150
+GBM_617|PBMC|CD4+ T cells,GBM_617,PBMC,CD4+ T cells,2165
+GBM_617|PBMC|CD8+ T cells,GBM_617,PBMC,CD8+ T cells,428
+GBM_617|PBMC|Macrophages,GBM_617,PBMC,Macrophages,31
+GBM_617|PBMC|Monocytes,GBM_617,PBMC,Monocytes,2673
+GBM_617|PBMC|NK cells,GBM_617,PBMC,NK cells,411
+GBM_617|PBMC|Neutrophils,GBM_617,PBMC,Neutrophils,684
+GBM_617|center|B cells,GBM_617,center,B cells,38
+GBM_617|center|CD4+ T cells,GBM_617,center,CD4+ T cells,180
+GBM_617|center|CD45- cells,GBM_617,center,CD45- cells,425
+GBM_617|center|CD8+ T cells,GBM_617,center,CD8+ T cells,317
+GBM_617|center|Macrophages,GBM_617,center,Macrophages,814
+GBM_617|center|Microglia,GBM_617,center,Microglia,470
+GBM_617|center|Monocytes,GBM_617,center,Monocytes,24
+GBM_617|center|NK cells,GBM_617,center,NK cells,101
+GBM_617|center|Neutrophils,GBM_617,center,Neutrophils,94
+GBM_617|periphery|CD4+ T cells,GBM_617,periphery,CD4+ T cells,358
+GBM_617|periphery|CD45- cells,GBM_617,periphery,CD45- cells,95
+GBM_617|periphery|CD8+ T cells,GBM_617,periphery,CD8+ T cells,343
+GBM_617|periphery|Macrophages,GBM_617,periphery,Macrophages,209
+GBM_617|periphery|Microglia,GBM_617,periphery,Microglia,479
+GBM_617|periphery|Monocytes,GBM_617,periphery,Monocytes,50
+GBM_617|periphery|NK cells,GBM_617,periphery,NK cells,110
+GBM_617|periphery|Neutrophils,GBM_617,periphery,Neutrophils,213
+GBM_622|PBMC|B cells,GBM_622,PBMC,B cells,131
+GBM_622|PBMC|CD4+ T cells,GBM_622,PBMC,CD4+ T cells,1927
+GBM_622|PBMC|CD8+ T cells,GBM_622,PBMC,CD8+ T cells,881
+GBM_622|PBMC|Monocytes,GBM_622,PBMC,Monocytes,529
+GBM_622|PBMC|NK cells,GBM_622,PBMC,NK cells,615
+GBM_622|center|B cells,GBM_622,center,B cells,97
+GBM_622|center|CD4+ T cells,GBM_622,center,CD4+ T cells,146
+GBM_622|center|CD45- cells,GBM_622,center,CD45- cells,69
+GBM_622|center|CD8+ T cells,GBM_622,center,CD8+ T cells,270
+GBM_622|center|Macrophages,GBM_622,center,Macrophages,130
+GBM_622|center|Microglia,GBM_622,center,Microglia,527
+GBM_622|center|Monocytes,GBM_622,center,Monocytes,29
+GBM_622|center|NK cells,GBM_622,center,NK cells,177
+GBM_622|periphery|CD4+ T cells,GBM_622,periphery,CD4+ T cells,85
+GBM_622|periphery|CD8+ T cells,GBM_622,periphery,CD8+ T cells,168
+GBM_622|periphery|Macrophages,GBM_622,periphery,Macrophages,73
+GBM_622|periphery|Microglia,GBM_622,periphery,Microglia,303
+GBM_622|periphery|NK cells,GBM_622,periphery,NK cells,144

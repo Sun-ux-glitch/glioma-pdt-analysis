@@ -1,0 +1,14 @@
+﻿analysis,comparison,n_metrics,metrics,effect_range,sign_concordant,significant_metrics
+Clinical survival (CGGA-325),OS per SD,2,ssGSEA;mean-rank,1.516 to 1.569,True,2
+Clinical survival (CGGA-693),OS per SD,2,ssGSEA;mean-rank,1.467 to 1.517,True,2
+Clinical survival (TCGA),OS per SD,2,ssGSEA;mean-rank,1.395 to 1.419,True,2
+Clinical survival (TCGA-GBM),OS per SD,2,ssGSEA;mean-rank,1.06 to 1.069,True,0
+Clinical survival (TCGA-LGG),OS per SD,2,ssGSEA;mean-rank,1.695 to 1.734,True,2
+GSE131928 10X,MES − AC,2,mean-rank;AUCell,0.0056 to 0.0066,True,1
+GSE131928 10X,NPC − AC,2,mean-rank;AUCell,0.006 to 0.0076,True,0
+GSE131928 10X,NPC − OPC,2,mean-rank;AUCell,0.0002 to 0.0012,True,0
+GSE131928 Smartseq2,MES − AC,2,mean-rank;AUCell,0.0007 to 0.0028,True,0
+GSE131928 Smartseq2,NPC − AC,2,mean-rank;AUCell,0.0005 to 0.0047,True,1
+GSE131928 Smartseq2,NPC − OPC,2,mean-rank;AUCell,0.0012 to 0.0073,True,2
+GSE197543 myeloid,periphery − center,3,ssGSEA;mean-rank;GSVA,-0.9769 to -0.0697,True,0
+GSE197543 myeloid,tumor − PBMC,3,ssGSEA;mean-rank;GSVA,-0.1335 to 0.136,False,0

@@ -1,0 +1,15 @@
+﻿sample_id,patient_id,region,n_cells
+9_GBM_604_PBMC,GBM_604,PBMC,5572
+7_GBM_604_center,GBM_604,center,3491
+8_GBM_604_periphery,GBM_604,periphery,1044
+3_GBM_609_PBMC,GBM_609,PBMC,5922
+2_GBM_609_periphery,GBM_609,periphery,1243
+12_GBM_616_PBMC,GBM_616,PBMC,9121
+10_GBM_616_center,GBM_616,center,845
+11_GBM_616_periphery,GBM_616,periphery,991
+15_GBM_617_PBMC,GBM_617,PBMC,6547
+13_GBM_617_center,GBM_617,center,2463
+14_GBM_617_periphery,GBM_617,periphery,1873
+6_GBM_622_PBMC,GBM_622,PBMC,4096
+4_GBM_622_center,GBM_622,center,1455
+5_GBM_622_periphery,GBM_622,periphery,803

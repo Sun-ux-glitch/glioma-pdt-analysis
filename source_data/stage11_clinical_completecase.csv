@@ -1,0 +1,11 @@
+﻿analysis,comparison,metric,n,events,effect,ci_low,ci_high,p,direction
+Clinical survival (TCGA),OS per SD,ssGSEA,670,247,1.395,1.245,1.563,9.129775978208363e-09,positive
+Clinical survival (TCGA),OS per SD,mean-rank,670,247,1.419,1.267,1.589,1.3316254787620607e-09,positive
+Clinical survival (TCGA-GBM),OS per SD,ssGSEA,159,122,1.06,0.889,1.265,0.5143063202169891,positive
+Clinical survival (TCGA-GBM),OS per SD,mean-rank,159,122,1.069,0.892,1.28,0.4691554064667799,positive
+Clinical survival (TCGA-LGG),OS per SD,ssGSEA,511,125,1.695,1.465,1.962,1.2602184123411417e-12,positive
+Clinical survival (TCGA-LGG),OS per SD,mean-rank,511,125,1.734,1.498,2.006,1.4244928786958384e-13,positive
+Clinical survival (CGGA-693),OS per SD,ssGSEA,657,394,1.467,1.334,1.614,2.8933880450392453e-15,positive
+Clinical survival (CGGA-693),OS per SD,mean-rank,657,394,1.517,1.38,1.666,4.768874052067746e-18,positive
+Clinical survival (CGGA-325),OS per SD,ssGSEA,313,218,1.516,1.332,1.725,2.882883766105271e-10,positive
+Clinical survival (CGGA-325),OS per SD,mean-rank,313,218,1.569,1.379,1.785,8.270797843292497e-12,positive

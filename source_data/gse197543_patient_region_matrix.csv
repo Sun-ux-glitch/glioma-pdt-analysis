@@ -1,0 +1,6 @@
+﻿patient_id,PBMC,center,periphery,has_center,has_periphery,has_PBMC
+GBM_604,5572,3491,1044,1,1,1
+GBM_609,5922,0,1243,0,1,1
+GBM_616,9121,845,991,1,1,1
+GBM_617,6547,2463,1873,1,1,1
+GBM_622,4096,1455,803,1,1,1

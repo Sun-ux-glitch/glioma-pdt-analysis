@@ -1,0 +1,100 @@
+﻿donor_id,cell_type,n_cells,mean_Macrophage_identity,median_Macrophage_identity,mean_Microglial_identity,median_Microglial_identity,in_LODO
+donor1,cycling myeloid cell,648,0.75147,0.7648,0.29587,0.29137,True
+donor1,macrophage,2230,0.66889,0.71435,0.16701,0.15826,True
+donor1,microglial cell,6663,0.72522,0.73974,0.26669,0.26186,True
+donor10,cycling myeloid cell,330,0.82197,0.85259,0.27011,0.27438,True
+donor10,macrophage,727,0.72658,0.78326,0.15646,0.13985,True
+donor10,microglial cell,854,0.82808,0.85287,0.27393,0.27466,True
+donor11,cycling myeloid cell,513,0.77483,0.79888,0.32353,0.32209,True
+donor11,dendritic cell,1,0.0,0.0,0.0,0.0,True
+donor11,macrophage,1721,0.69961,0.75373,0.2037,0.19513,True
+donor11,microglial cell,3919,0.75324,0.76759,0.34675,0.34381,True
+donor12,cycling myeloid cell,23,0.69775,0.72398,0.22606,0.17211,True
+donor12,macrophage,88,0.50351,0.54016,0.08773,0.07844,True
+donor12,microglial cell,401,0.55171,0.58808,0.16478,0.12989,True
+donor13,cycling myeloid cell,41,0.78907,0.8155,0.45299,0.44647,True
+donor13,macrophage,98,0.29793,0.17122,0.10272,0.08362,True
+donor13,microglial cell,443,0.73547,0.78069,0.36965,0.38518,True
+donor14,cycling myeloid cell,78,0.63625,0.6587,0.13532,0.10473,True
+donor14,dendritic cell,1,0.04068,0.04068,0.04577,0.04577,True
+donor14,macrophage,1032,0.52531,0.58804,0.07076,0.04708,True
+donor14,microglial cell,2981,0.56344,0.57676,0.14947,0.14205,True
+donor16,cycling myeloid cell,72,0.65163,0.71144,0.21363,0.21527,True
+donor16,macrophage,385,0.54172,0.59888,0.08947,0.04823,True
+donor16,microglial cell,654,0.64038,0.66281,0.22077,0.21364,True
+donor17,cycling myeloid cell,125,0.69486,0.70063,0.51605,0.54582,True
+donor17,dendritic cell,2,0.25021,0.25021,0.06139,0.06139,True
+donor17,macrophage,898,0.69996,0.73676,0.37226,0.37309,True
+donor17,microglial cell,7906,0.66977,0.66996,0.4997,0.51033,True
+donor18,myeloid cell,19,0.34553,0.37858,0.25062,0.27118,True
+donor2,cycling myeloid cell,25,0.79158,0.81833,0.32004,0.3175,True
+donor2,macrophage,201,0.77024,0.78855,0.20985,0.19625,True
+donor2,microglial cell,450,0.7785,0.79253,0.37244,0.38307,True
+donor20,myeloid cell,35,0.37065,0.31716,0.22102,0.22584,True
+donor23,cycling myeloid cell,109,0.44587,0.46704,0.05279,0.04616,True
+donor23,macrophage,999,0.29115,0.28532,0.02074,0.0,True
+donor23,microglial cell,1835,0.35012,0.3583,0.0348,0.0,True
+donor25,cycling myeloid cell,516,0.72508,0.74062,0.25881,0.25848,True
+donor25,dendritic cell,3,0.45493,0.42107,0.0442,0.04404,True
+donor25,macrophage,1191,0.59621,0.64297,0.1257,0.09635,True
+donor25,microglial cell,3116,0.69242,0.70459,0.24579,0.24408,True
+donor27,cycling myeloid cell,252,0.78326,0.81855,0.41723,0.42836,True
+donor27,macrophage,1245,0.68917,0.75877,0.27349,0.27598,True
+donor27,microglial cell,4832,0.73058,0.7568,0.3997,0.41151,True
+donor29,cycling myeloid cell,625,0.81266,0.83178,0.37527,0.38374,True
+donor29,dendritic cell,11,0.26876,0.219,0.05353,0.03953,True
+donor29,macrophage,2135,0.77738,0.82765,0.26848,0.27685,True
+donor29,microglial cell,8310,0.76735,0.78261,0.34082,0.35005,True
+donor3,myeloid cell,30,0.34443,0.31506,0.20471,0.20579,True
+donor31,cycling myeloid cell,250,0.73249,0.8061,0.15608,0.1464,False
+donor31,dendritic cell,142,0.11374,0.10482,0.02797,0.0,False
+donor31,macrophage,7531,0.61291,0.6845,0.11295,0.1087,False
+donor31,microglial cell,6910,0.71154,0.7778,0.14237,0.13474,False
+donor33,cycling myeloid cell,179,0.66709,0.66907,0.47009,0.47896,True
+donor33,macrophage,172,0.43345,0.49863,0.20195,0.17627,True
+donor33,microglial cell,1029,0.66131,0.66524,0.44019,0.44997,True
+donor35,cycling myeloid cell,122,0.75226,0.7821,0.34069,0.36027,True
+donor35,dendritic cell,2,0.04687,0.04687,0.17676,0.17676,True
+donor35,macrophage,744,0.60187,0.65383,0.14184,0.11282,True
+donor35,microglial cell,665,0.7101,0.75748,0.33916,0.36752,True
+donor37,cycling myeloid cell,157,0.8188,0.83622,0.33665,0.32557,True
+donor37,macrophage,782,0.77951,0.82665,0.24226,0.25301,True
+donor37,microglial cell,1717,0.79227,0.82349,0.34281,0.34963,True
+donor39,cycling myeloid cell,403,0.80131,0.82924,0.32077,0.32067,True
+donor39,dendritic cell,10,0.23282,0.13293,0.08021,0.04599,True
+donor39,macrophage,1789,0.6918,0.78114,0.21504,0.21585,True
+donor39,microglial cell,5636,0.71541,0.74033,0.27821,0.2773,True
+donor40,cycling myeloid cell,26,0.49563,0.50303,0.0782,0.05016,True
+donor40,macrophage,358,0.47746,0.50001,0.05017,0.04639,True
+donor40,microglial cell,2682,0.38267,0.39467,0.06091,0.04887,True
+donor42,cycling myeloid cell,782,0.70144,0.71587,0.25276,0.25555,True
+donor42,dendritic cell,6,0.29676,0.28627,0.09262,0.0396,True
+donor42,macrophage,3482,0.53746,0.61395,0.12544,0.11052,True
+donor42,microglial cell,5854,0.67931,0.69014,0.21086,0.21415,True
+donor42,myeloid cell,476,0.2678,0.25068,0.0919,0.05574,True
+donor43,cycling myeloid cell,897,0.74309,0.74929,0.29887,0.30167,True
+donor43,dendritic cell,8,0.13182,0.09892,0.01672,0.0,True
+donor43,macrophage,2320,0.63157,0.68886,0.16622,0.16728,True
+donor43,microglial cell,6433,0.7193,0.72606,0.28222,0.28152,True
+donor45,cycling myeloid cell,1049,0.75638,0.77527,0.2587,0.26172,True
+donor45,dendritic cell,32,0.0528,0.03935,0.02649,0.0,True
+donor45,macrophage,2867,0.68042,0.75866,0.17844,0.18129,True
+donor45,microglial cell,7838,0.74395,0.76073,0.21986,0.21819,True
+donor49,myeloid cell,703,0.28051,0.28374,0.13211,0.11377,True
+donor52,myeloid cell,84,0.21839,0.21413,0.11491,0.09813,True
+donor53,myeloid cell,534,0.08487,0.08372,0.22772,0.21721,True
+donor54,myeloid cell,47,0.23956,0.22668,0.13489,0.13371,True
+donor55,myeloid cell,65,0.46713,0.46385,0.15531,0.14929,True
+donor56,myeloid cell,719,0.25367,0.24907,0.09605,0.08933,True
+donor59,myeloid cell,73,0.2524,0.23891,0.32612,0.33588,True
+donor61,myeloid cell,213,0.22584,0.21973,0.14652,0.13262,True
+donor62,myeloid cell,502,0.13062,0.11898,0.24978,0.24547,True
+donor63,myeloid cell,1138,0.06226,0.04238,0.25362,0.25874,True
+donor7,cycling myeloid cell,20,0.72165,0.71934,0.48254,0.48149,True
+donor7,dendritic cell,1,0.15321,0.15321,0.0,0.0,True
+donor7,macrophage,128,0.75267,0.7629,0.31178,0.31884,True
+donor7,microglial cell,1451,0.62388,0.64289,0.34616,0.35234,True
+donor9,cycling myeloid cell,1178,0.78173,0.81383,0.26098,0.26166,True
+donor9,dendritic cell,18,0.29102,0.26766,0.04487,0.04113,True
+donor9,macrophage,3191,0.72937,0.7822,0.19093,0.19185,True
+donor9,microglial cell,5170,0.77866,0.81135,0.27552,0.2789,True

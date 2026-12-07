@@ -1,0 +1,15 @@
+﻿dataset,comparison,n_paired_samples,median_diff,n_positive,n_negative,wilcoxon_p
+Smartseq2,MES_vs_AC,20,0.0028,12.0,8.0,0.4091
+Smartseq2,MES_vs_OPC,14,0.003,9.0,5.0,0.104
+Smartseq2,MES_vs_NPC,19,-0.003,6.0,13.0,0.2753
+Smartseq2,AC_vs_OPC,13,0.0056,7.0,6.0,0.5417
+Smartseq2,AC_vs_NPC,18,-0.0047,4.0,14.0,0.0159
+Smartseq2,OPC_vs_NPC,18,-0.0073,3.0,15.0,0.0047
+Smartseq2,Friedman_all4,11,,,,0.1039
+10X,MES_vs_AC,9,0.0056,7.0,2.0,0.25
+10X,MES_vs_OPC,10,-0.001,5.0,5.0,0.8457
+10X,MES_vs_NPC,10,-0.001,3.0,7.0,0.625
+10X,AC_vs_OPC,9,-0.0069,2.0,7.0,0.0742
+10X,AC_vs_NPC,9,-0.006,3.0,6.0,0.7344
+10X,OPC_vs_NPC,10,-0.0002,5.0,5.0,1.0
+10X,Friedman_all4,9,,,,0.2544

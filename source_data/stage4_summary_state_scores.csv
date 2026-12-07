@@ -1,0 +1,9 @@
+﻿dataset,state,n_cells,median_M_rel_rank
+Smartseq2,MES,1619,0.8554
+Smartseq2,AC,1931,0.8541
+Smartseq2,OPC,1211,0.8437
+Smartseq2,NPC,2102,0.8645
+10X,MES,7291,0.9716
+10X,AC,4092,0.9433
+10X,OPC,1844,0.9734
+10X,NPC,2974,0.965

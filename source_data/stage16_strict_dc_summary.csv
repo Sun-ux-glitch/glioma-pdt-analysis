@@ -1,0 +1,4 @@
+﻿comparator,n_donors,median_observed_delta,n_positive,n_null_above,median_null
+macrophage,8,0.0806,7,6,-0.0029
+microglial cell,8,0.0944,7,7,-0.0019
+cycling myeloid cell,8,0.0723,6,6,-0.0076

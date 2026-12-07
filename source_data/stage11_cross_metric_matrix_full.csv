@@ -1,0 +1,29 @@
+﻿analysis,comparison,metric,n,effect,p,direction,events,ci_low,ci_high
+GSE197543 myeloid,periphery − center,ssGSEA,4,-0.82,0.625,negative,,,
+GSE197543 myeloid,tumor − PBMC,ssGSEA,5,-0.0039,1.0,negative,,,
+GSE197543 myeloid,periphery − center,mean-rank,4,-0.9769,0.375,negative,,,
+GSE197543 myeloid,tumor − PBMC,mean-rank,5,0.136,0.625,positive,,,
+GSE197543 myeloid,periphery − center,GSVA,4,-0.0697,1.0,negative,,,
+GSE197543 myeloid,tumor − PBMC,GSVA,5,-0.1335,0.0625,negative,,,
+GSE131928 Smartseq2,NPC − AC,mean-rank,18,0.0047,0.0159,positive,,,
+GSE131928 Smartseq2,NPC − OPC,mean-rank,18,0.0073,0.0047,positive,,,
+GSE131928 Smartseq2,MES − AC,mean-rank,20,0.0028,0.4091,positive,,,
+GSE131928 10X,NPC − AC,mean-rank,9,0.006,0.7344,positive,,,
+GSE131928 10X,NPC − OPC,mean-rank,10,0.0002,1.0,positive,,,
+GSE131928 10X,MES − AC,mean-rank,9,0.0056,0.25,positive,,,
+GSE131928 Smartseq2,NPC − AC,AUCell,18,0.0005,0.2837,positive,,,
+GSE131928 Smartseq2,NPC − OPC,AUCell,18,0.0012,0.0104,positive,,,
+GSE131928 Smartseq2,MES − AC,AUCell,20,0.0007,0.2611,positive,,,
+GSE131928 10X,NPC − AC,AUCell,9,0.0076,0.0742,positive,,,
+GSE131928 10X,NPC − OPC,AUCell,10,0.0012,0.3223,positive,,,
+GSE131928 10X,MES − AC,AUCell,9,0.0066,0.0078,positive,,,
+Clinical survival (TCGA),OS per SD,ssGSEA,670,1.395,9.129775978208363e-09,positive,247.0,1.245,1.563
+Clinical survival (TCGA),OS per SD,mean-rank,670,1.419,1.3316254787620607e-09,positive,247.0,1.267,1.589
+Clinical survival (TCGA-GBM),OS per SD,ssGSEA,159,1.06,0.5143063202169891,positive,122.0,0.889,1.265
+Clinical survival (TCGA-GBM),OS per SD,mean-rank,159,1.069,0.4691554064667799,positive,122.0,0.892,1.28
+Clinical survival (TCGA-LGG),OS per SD,ssGSEA,511,1.695,1.2602184123411417e-12,positive,125.0,1.465,1.962
+Clinical survival (TCGA-LGG),OS per SD,mean-rank,511,1.734,1.4244928786958384e-13,positive,125.0,1.498,2.006
+Clinical survival (CGGA-693),OS per SD,ssGSEA,657,1.467,2.8933880450392453e-15,positive,394.0,1.334,1.614
+Clinical survival (CGGA-693),OS per SD,mean-rank,657,1.517,4.768874052067746e-18,positive,394.0,1.38,1.666
+Clinical survival (CGGA-325),OS per SD,ssGSEA,313,1.516,2.882883766105271e-10,positive,218.0,1.332,1.725
+Clinical survival (CGGA-325),OS per SD,mean-rank,313,1.569,8.270797843292497e-12,positive,218.0,1.379,1.785

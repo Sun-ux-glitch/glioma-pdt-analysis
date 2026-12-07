@@ -1,0 +1,46 @@
+﻿group,patient_id,cell_type,n_cells
+GBM_604|B cells,GBM_604,B cells,463
+GBM_604|CD4+ T cells,GBM_604,CD4+ T cells,1957
+GBM_604|CD45- cells,GBM_604,CD45- cells,3364
+GBM_604|CD8+ T cells,GBM_604,CD8+ T cells,1229
+GBM_604|Macrophages,GBM_604,Macrophages,326
+GBM_604|Microglia,GBM_604,Microglia,93
+GBM_604|Monocytes,GBM_604,Monocytes,1557
+GBM_604|NK cells,GBM_604,NK cells,879
+GBM_604|Neutrophils,GBM_604,Neutrophils,239
+GBM_609|B cells,GBM_609,B cells,512
+GBM_609|CD4+ T cells,GBM_609,CD4+ T cells,3142
+GBM_609|CD45- cells,GBM_609,CD45- cells,220
+GBM_609|CD8+ T cells,GBM_609,CD8+ T cells,583
+GBM_609|Macrophages,GBM_609,Macrophages,47
+GBM_609|Microglia,GBM_609,Microglia,59
+GBM_609|Monocytes,GBM_609,Monocytes,1666
+GBM_609|NK cells,GBM_609,NK cells,835
+GBM_609|Neutrophils,GBM_609,Neutrophils,101
+GBM_616|B cells,GBM_616,B cells,213
+GBM_616|CD4+ T cells,GBM_616,CD4+ T cells,2465
+GBM_616|CD45- cells,GBM_616,CD45- cells,486
+GBM_616|CD8+ T cells,GBM_616,CD8+ T cells,824
+GBM_616|Macrophages,GBM_616,Macrophages,133
+GBM_616|Microglia,GBM_616,Microglia,37
+GBM_616|Monocytes,GBM_616,Monocytes,5569
+GBM_616|NK cells,GBM_616,NK cells,1047
+GBM_616|Neutrophils,GBM_616,Neutrophils,183
+GBM_617|B cells,GBM_617,B cells,204
+GBM_617|CD4+ T cells,GBM_617,CD4+ T cells,2703
+GBM_617|CD45- cells,GBM_617,CD45- cells,525
+GBM_617|CD8+ T cells,GBM_617,CD8+ T cells,1088
+GBM_617|Macrophages,GBM_617,Macrophages,1054
+GBM_617|Microglia,GBM_617,Microglia,949
+GBM_617|Monocytes,GBM_617,Monocytes,2747
+GBM_617|NK cells,GBM_617,NK cells,622
+GBM_617|Neutrophils,GBM_617,Neutrophils,991
+GBM_622|B cells,GBM_622,B cells,244
+GBM_622|CD4+ T cells,GBM_622,CD4+ T cells,2158
+GBM_622|CD45- cells,GBM_622,CD45- cells,73
+GBM_622|CD8+ T cells,GBM_622,CD8+ T cells,1319
+GBM_622|Macrophages,GBM_622,Macrophages,203
+GBM_622|Microglia,GBM_622,Microglia,830
+GBM_622|Monocytes,GBM_622,Monocytes,564
+GBM_622|NK cells,GBM_622,NK cells,936
+GBM_622|Neutrophils,GBM_622,Neutrophils,27

@@ -1,0 +1,11 @@
+# Data / large files
+01_data/
+*.h5ad
+*.mtx
+*.mtx.gz
+*.h5
+.venv/
+.venv-surv/
+__pycache__/
+*.pyc
+.tmp_review/

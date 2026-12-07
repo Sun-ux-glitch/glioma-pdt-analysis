@@ -1,0 +1,14 @@
+GSM,sample_code,patient,region,n_spots,n_genes_total,module_genes_total,module_genes_found,module_coverage_fraction,moran_I,p_value,permutations,neighbor_method,seed
+GSM7596587,mgh258,MGH258,unannotated,2397,33538,174,171,0.9827586207,0.4831117586,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857793
+GSM7596588,zh881inf,ZH881,infiltrating,1387,33538,174,171,0.9827586207,0.2276591509,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857794
+GSM7596589,zh881t1,ZH881,T1 contrast-enhancing,2792,33538,174,171,0.9827586207,0.353053128,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857795
+GSM7596590,zh916bulk,ZH916,bulk,2199,33538,174,171,0.9827586207,0.6692273406,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857796
+GSM7596591,zh916inf,ZH916,infiltrating,1280,33538,174,171,0.9827586207,0.3379589357,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857797
+GSM7596592,zh916t1,ZH916,T1 contrast-enhancing,2780,33538,174,171,0.9827586207,0.7918920145,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857798
+GSM7596593,zh1007inf,ZH1007,infiltrating,1436,33538,174,171,0.9827586207,0.5202054888,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857799
+GSM7596594,zh1007nec,ZH1007,necrotic,955,33538,174,171,0.9827586207,0.3848323476,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857800
+GSM7596595,zh1019inf,ZH1019,infiltrating,1726,33538,174,171,0.9827586207,0.4630587736,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857801
+GSM7596596,zh1019t1,ZH1019,T1 contrast-enhancing,1112,33538,174,171,0.9827586207,0.3329641628,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857802
+GSM7596597,zh8811a,ZH881,bulk,2486,33538,174,171,0.9827586207,0.620745103,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857803
+GSM7596598,zh8811b,ZH881,bulk,2595,33538,174,171,0.9827586207,0.6593158747,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857804
+GSM7596599,zh8812,ZH881,bulk,2343,33538,174,171,0.9827586207,0.5442187708,0.001,999,symmetric_union_6NN_pixel_coordinates_row_standardized,20857805
